@@ -124,12 +124,12 @@ const yogesh = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=2004Yogesh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2004Yogesh&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=2004Yogesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2004Yogesh&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&langs_count=6&card_width=350" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2004Yogesh&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=2004Yogesh&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
